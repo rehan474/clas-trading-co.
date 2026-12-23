@@ -5,7 +5,7 @@ const post=posts.find(p=>p.slug===route.params.slug&&p.status==='published')
 if(!post)throw createError({statusCode:404,statusMessage:'Article not found'})
 usePageSeo(post.title.ar,post.title.en)
 const related=posts.filter(p=>p.status==='published'&&p.slug!==post.slug)
-useHead(()=>({script:[{type:'application/ld+json',innerHTML:JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:post.title[ar.value?'ar':'en'],datePublished:post.date,author:{'@type':'Organization',name:'Clas Trading Co.'},publisher:{'@type':'Organization',name:'Clas Trading Co.'},inLanguage:ar.value?'ar-SA':'en-SA',mainEntityOfPage:'https://clastradingcompany.com'+route.path})}]}))
+useHead(()=>({script:[{type:'application/ld+json',innerHTML:JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:post.title[ar.value?'ar':'en'],datePublished:post.date,author:{'@type':'Organization',name:'Clas Trading Co.'},publisher:{'@type':'Organization',name:'Clas Trading Co.'},inLanguage:ar.value?'ar-SA':'en-SA',mainEntityOfPage:'https://www.clastradingcompany.com'+route.path})}]}))
 
 </script>
 <template>
