@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { business, track } from '~/utils/business'
 const { ar, c } = useCopy()
-const source = computed(() => `https://maps.google.com/maps?q=${business.lat},${business.lng}&z=17&hl=${ar.value ? 'ar' : 'en'}&output=embed`)
+const source = computed(() => `https://www.google.com/maps?q=${business.lat},${business.lng}&z=17&hl=${ar.value ? 'ar' : 'en'}&output=embed`)
 </script>
 <template>
   <div class="office-map">
